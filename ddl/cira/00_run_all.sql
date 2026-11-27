@@ -30,3 +30,4 @@
 \ir 11_git_integration.sql          -- SN_CIRA_GIT_REPO, SN_CIRA_GIT_COMMIT, SN_CIRA_GIT_PR
 \ir 12_versions_and_milestones.sql  -- SN_CIRA_VERSION, SN_CIRA_ISSUE_VERSION, SN_CIRA_MILESTONE, SN_CIRA_MILESTONE_ISSUE
 \ir 13_search.sql                   -- SN_CIRA_SAVED_FILTER, SN_CIRA_ISSUE_SEARCH_IDX
+\ir 14_spaces.sql                   -- SN_CIRA_SPACE + SPACE_ID/FEATURE_* 컬럼 (d94-query V630)
