@@ -1,6 +1,6 @@
 -- ============================================================
--- 14. 작업 공간(Space) · 2단계 Feature · 3단계 산출물 규칙 — d94-query Flyway V630 의 스키마 부분
--- (데이터 이관은 V630 원본 참고). SN_CIRA_PROJECT_FIELD·USER_COLUMN_PREF·DOC_RULE 는 V590·V620 에서 생성
+-- 14. 작업 공간(Space) · 2단계 Feature · 3단계 산출물 규칙 — d94-query Flyway V650 의 스키마 부분
+-- (데이터 이관은 V650 원본 참고). SN_CIRA_PROJECT_FIELD·USER_COLUMN_PREF·DOC_RULE 는 V590·V620 에서 생성
 -- ============================================================
 
 CREATE TABLE IF NOT EXISTS SN_CIRA_SPACE
